@@ -1,0 +1,14 @@
+{
+    "nom": "Durand",
+    "prenom": "Jean-Pierre",
+    "date_naissance": "23/05/1985",
+    "adresse" : {"num":6, "rue":"impasse du rossignol","ville":"Tours","cp":"37000"},
+    "loisirs" :[
+        {"musique" : "jazz",
+        "lecture" : "BD"
+    },
+    {
+        "sport" : ["tennis","football","pétanque"]
+    }
+    ]
+}

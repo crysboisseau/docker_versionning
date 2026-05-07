@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project-private xmlns="http://www.netbeans.org/ns/project-private/1">
+    <editor-bookmarks xmlns="http://www.netbeans.org/ns/editor-bookmarks/2" lastBookmarkId="0"/>
+    <open-files xmlns="http://www.netbeans.org/ns/projectui-open-files/2">
+        <group>
+            <file>file:/C:/xampp/htdocs/mvc-millenuits/controleurs/ControleurAuthentification.php</file>
+            <file>file:/C:/xampp/htdocs/mvc-millenuits/index.php</file>
+            <file>file:/C:/xampp/htdocs/mvc-millenuits/controleurs/ControleurCommerciaux.php</file>
+            <file>file:/C:/xampp/htdocs/mvc-millenuits/controleurs/ControleurDistributeurs.php</file>
+            <file>file:/C:/xampp/htdocs/mvc-millenuits/controleurs/ControleurContacts.php</file>
+            <file>file:/C:/xampp/htdocs/mvc-millenuits/vues/vues_millenuits/vue_accueil.php</file>
+            <file>file:/C:/xampp/htdocs/mvc-millenuits/passerelles/Connexion.php</file>
+            <file>file:/C:/xampp/htdocs/mvc-millenuits/passerelles/PasserelleAuthentification.php</file>
+            <file>file:/C:/xampp/htdocs/mvc-millenuits/vues/vues_millenuits/vue_menu.php</file>
+            <file>file:/C:/xampp/htdocs/mvc-millenuits/vues/vues_millenuits/vue_tableau_bord.php</file>
+            <file>file:/C:/xampp/htdocs/mvc-millenuits/passerelles/PasserelleCommerciaux.php</file>
+            <file>file:/C:/xampp/htdocs/mvc-millenuits/vues/vues_commerciaux/vue_liste_commerciaux.php</file>
+            <file>file:/C:/xampp/htdocs/mvc-millenuits/vues/vues_commerciaux/vue_ajouter_commercial.php</file>
+            <file>file:/C:/xampp/htdocs/mvc-millenuits/vues/vues_millenuits/vue_connexion.php</file>
+            <file>file:/C:/xampp/htdocs/mvc-millenuits/json/index.html</file>
+            <file>file:/C:/xampp/htdocs/mvc-millenuits/passerelles/PasserelleProduits.php</file>
+            <file>file:/C:/xampp/htdocs/mvc-millenuits/controleurs/ControleurProduits.php</file>
+            <file>file:/C:/xampp/htdocs/mvc-millenuits/vues/vues_produits/vue_ajouter_produit.php</file>
+            <file>file:/C:/xampp/htdocs/mvc-millenuits/vues/vues_produits/vue_liste_produits.php</file>
+            <file>file:/C:/xampp/htdocs/mvc-millenuits/vues/vues_produits.php</file>
+        </group>
+    </open-files>
+</project-private>
